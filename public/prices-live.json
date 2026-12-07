@@ -1,103 +1,103 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T05:53:19.317Z",
+  "updatedAt": "2026-12-07T04:49:14.725Z",
   "sourcesUsed": [
     "torob",
     "basalam"
   ],
-  "liveMatchedCount": 139,
+  "liveMatchedCount": 141,
   "totalCount": 167,
   "prices": {
-    "ING_LAMB_STEW": {
-      "unitPriceToman": 2400,
-      "packPriceToman": 1200000,
+    "ING_BEEF_SIRLOIN": {
+      "unitPriceToman": 2200,
+      "packPriceToman": 1100000,
       "source": "torob",
-      "sampleTitle": "گوشت خورشتی با استخوان گوسفندی (یک کیلو)",
-      "sampleCount": 12
+      "sampleTitle": "راسته مغز گوساله - از ۱ کیلو تا ۱۰۰۰ کیلو گرم",
+      "sampleCount": 13
     },
     "ING_BEEF_MINCED": {
       "unitPriceToman": 1500,
       "packPriceToman": 750000,
-      "source": "basalam",
-      "sampleTitle": "گوشت گوساله گلوگاه و سردست چرخ کرده کم چرب وزن 2000 گرم",
-      "sampleCount": 16
-    },
-    "ING_BEEF_SIRLOIN": {
-      "unitPriceToman": 2100,
-      "packPriceToman": 1050000,
       "source": "torob",
-      "sampleTitle": "راسته مغز گوساله - از ۱ کیلو تا ۱۰۰۰ کیلو گرم",
-      "sampleCount": 14
+      "sampleTitle": "گوشت چرخ کرده گوساله لخم ۱ کیلوگرم",
+      "sampleCount": 15
+    },
+    "ING_LAMB_STEW": {
+      "unitPriceToman": 2600,
+      "packPriceToman": 1300000,
+      "source": "torob",
+      "sampleTitle": "گوشت خورشتی مخلوط با استخوان گوسفندی نر 1 کیلوگرم",
+      "sampleCount": 11
     },
     "ING_LAMB_SHANK": {
-      "unitPriceToman": 1800,
-      "packPriceToman": 1080000,
-      "source": "basalam",
-      "sampleTitle": "ماهیچه گوسفندی(شیشک جوان)(1kg)",
+      "unitPriceToman": 1900,
+      "packPriceToman": 1140000,
+      "source": "torob",
+      "sampleTitle": "ماهیچه گوسفندی تازه (1kg)",
       "sampleCount": 9
     },
     "ING_CHICKEN_BREAST": {
-      "unitPriceToman": 885,
-      "packPriceToman": 885000,
-      "source": "torob",
-      "sampleTitle": "سینه مرغ بدون استخوان ممتاز ۱ کیلوگرم",
-      "sampleCount": 10
+      "unitPriceToman": 900,
+      "packPriceToman": 900000,
+      "source": "basalam",
+      "sampleTitle": "سینه بدون استخوان مرغ ممتاز 1000 گرم",
+      "sampleCount": 11
     },
     "ING_CHICKEN_THIGH": {
-      "unitPriceToman": 360,
-      "packPriceToman": 360000,
+      "unitPriceToman": 440,
+      "packPriceToman": 440000,
       "source": "basalam",
-      "sampleTitle": "ران مرغ (1kg)",
-      "sampleCount": 7
+      "sampleTitle": "ران مرغ با کمر یک کیلویی",
+      "sampleCount": 9
+    },
+    "ING_TURKEY_BREAST": {
+      "unitPriceToman": 930,
+      "packPriceToman": 465000,
+      "source": "basalam",
+      "sampleTitle": "سینه بوقلمون بدون استخوان یک کیلویی",
+      "sampleCount": 8
     },
     "ING_CHICKEN_MINCED": {
       "unitPriceToman": 575,
       "packPriceToman": 288000,
       "source": "basalam",
       "sampleTitle": "گوشت مرغ(چرخ کرده )20کیلویی عمده",
-      "sampleCount": 2
-    },
-    "ING_TURKEY_BREAST": {
-      "unitPriceToman": 905,
-      "packPriceToman": 453000,
-      "source": "basalam",
-      "sampleTitle": "سینه بی استخوان بوقلمون (2kg)",
-      "sampleCount": 10
-    },
-    "ING_WHITE_FISH": {
-      "unitPriceToman": 1200,
-      "packPriceToman": 600000,
-      "source": "torob",
-      "sampleTitle": "فیله ماهی قزل آلا بسته بندی 800 گرمی",
-      "sampleCount": 2
+      "sampleCount": 3
     },
     "ING_SALMON_FILLET": {
-      "unitPriceToman": 2400,
-      "packPriceToman": 960000,
+      "unitPriceToman": 2500,
+      "packPriceToman": 1000000,
       "source": "torob",
       "sampleTitle": "فیله ماهی سالمون تازه 1 کیلوگرم",
       "sampleCount": 4
     },
+    "ING_WHITE_FISH": {
+      "unitPriceToman": 800,
+      "packPriceToman": 400000,
+      "source": "basalam",
+      "sampleTitle": "فیله ماهی قزل آلا(پاک شده) وزن 500 و 1000 گرم",
+      "sampleCount": 3
+    },
     "ING_SHRIMP": {
-      "unitPriceToman": 2100,
-      "packPriceToman": 1050000,
+      "unitPriceToman": 1900,
+      "packPriceToman": 950000,
       "source": "torob",
-      "sampleTitle": "فیله میگو پلویی پروفیش ۵۰۰ گرم",
-      "sampleCount": 6
+      "sampleTitle": "میگو بدون پوست پلویی سایز ۲۰۰-۱۵۰ وزن ۵۰۰ گرم",
+      "sampleCount": 9
     },
     "ING_TUNA_CAN": {
       "unitPriceToman": 1400,
       "packPriceToman": 252000,
       "source": "torob",
-      "sampleTitle": "تن ماهی ایلیکا ۱۸۰ گرم",
-      "sampleCount": 21
+      "sampleTitle": "کنسرو تن ماهی گلکسی با شوید در روغن گیاهی ۱۸۰ گرم ۶ عددی",
+      "sampleCount": 20
     },
     "ING_EGG": {
-      "unitPriceToman": 23100,
-      "packPriceToman": 347000,
+      "unitPriceToman": 21300,
+      "packPriceToman": 320000,
       "source": "torob",
-      "sampleTitle": "سلامت تخم مرغ شانه ای 30 عددی",
-      "sampleCount": 8
+      "sampleTitle": "تخم مرغ بسته بندی ۳۰ عددی",
+      "sampleCount": 11
     },
     "ING_TOFU": {
       "unitPriceToman": 1000,
@@ -107,24 +107,24 @@
       "sampleCount": 3
     },
     "ING_SOY_PROTEIN": {
-      "unitPriceToman": 370,
-      "packPriceToman": 93000,
-      "source": "torob",
-      "sampleTitle": "سویا خوراکی ریز بسته بندی - 900 گرم",
-      "sampleCount": 13
+      "unitPriceToman": 290,
+      "packPriceToman": 73000,
+      "source": "basalam",
+      "sampleTitle": "سویا خوراکی ریز فله 2 کیلوگرم ",
+      "sampleCount": 10
     },
     "ING_BEEF_SAUSAGE": {
       "unitPriceToman": 800,
       "packPriceToman": 320000,
       "source": "basalam",
       "sampleTitle": "سوسیس خرد شده، 90 درصد گوشت، 500 گرم",
-      "sampleCount": 3
+      "sampleCount": 4
     },
-    "ING_RED_ONION": {
-      "unitPriceToman": 110,
-      "packPriceToman": 55000,
+    "ING_LAMB_LIVER": {
+      "unitPriceToman": 1100,
+      "packPriceToman": 550000,
       "source": "torob",
-      "sampleTitle": "پیاز قرمز ریز (یک کیلوگرمی)",
+      "sampleTitle": "دل و جگر شترمرغ ۱.۵ کیلوگرم کشتار روز",
       "sampleCount": 1
     },
     "ING_ONION": {
@@ -134,25 +134,39 @@
       "sampleTitle": "پیاز ریز درجه یک ۱ کیلوگرم",
       "sampleCount": 1
     },
+    "ING_RED_ONION": {
+      "unitPriceToman": 110,
+      "packPriceToman": 55000,
+      "source": "torob",
+      "sampleTitle": "پیاز قرمز ریز (یک کیلوگرمی)",
+      "sampleCount": 1
+    },
     "ING_GARLIC": {
       "unitPriceToman": 3000,
       "packPriceToman": 36000,
       "source": "basalam",
-      "sampleTitle": "سیرسیاه یک کیلویی تازه و پاستیلی درجه یک",
+      "sampleTitle": "سیر محلی تازه ارگانیک یک کیلویی گیلان.رشت",
       "sampleCount": 6
     },
-    "ING_CHERRY_TOMATO": {
-      "unitPriceToman": 230,
-      "packPriceToman": 69000,
+    "ING_TOMATO": {
+      "unitPriceToman": 200,
+      "packPriceToman": 200000,
       "source": "torob",
-      "sampleTitle": "گوجه فرنگی گیلاسی(۴۰۰ گرم)",
-      "sampleCount": 2
+      "sampleTitle": "گوجه فرنگی عمده 5 کیلوگرم",
+      "sampleCount": 3
+    },
+    "ING_CHERRY_TOMATO": {
+      "unitPriceToman": 200,
+      "packPriceToman": 60000,
+      "source": "torob",
+      "sampleTitle": "گوجه فرنگی عمده 5 کیلوگرم",
+      "sampleCount": 3
     },
     "ING_POTATO": {
-      "unitPriceToman": 85,
-      "packPriceToman": 85000,
+      "unitPriceToman": 90,
+      "packPriceToman": 90000,
       "source": "torob",
-      "sampleTitle": "سیب‌زمینی ۱ کیلوگرم",
+      "sampleTitle": "سیب زمینی متوسط دستچین 5 کیلوگرم",
       "sampleCount": 2
     },
     "ING_SWEET_POTATO": {
@@ -163,11 +177,18 @@
       "sampleCount": 1
     },
     "ING_EGGPLANT": {
-      "unitPriceToman": 130,
-      "packPriceToman": 130000,
-      "source": "basalam",
-      "sampleTitle": "بادمجان سیاه قلمی",
-      "sampleCount": 1
+      "unitPriceToman": 100,
+      "packPriceToman": 100000,
+      "source": "torob",
+      "sampleTitle": "بادمجان رسمی دستچین 2 کیلوگرم",
+      "sampleCount": 3
+    },
+    "ING_ZUCCHINI": {
+      "unitPriceToman": 165,
+      "packPriceToman": 165000,
+      "source": "torob",
+      "sampleTitle": "کدو سبز Fresh مقدار 1 کیلوگرم",
+      "sampleCount": 2
     },
     "ING_PUMPKIN": {
       "unitPriceToman": 60,
@@ -176,47 +197,40 @@
       "sampleTitle": "کدو حلوایی محلی اورگانیک سایز متوسط 3370 گرم",
       "sampleCount": 3
     },
-    "ING_ZUCCHINI": {
-      "unitPriceToman": 175,
-      "packPriceToman": 175000,
-      "source": "torob",
-      "sampleTitle": "تخمه کدو مشهدی ۱ کیلوگرم",
-      "sampleCount": 2
-    },
     "ING_CARROT": {
       "unitPriceToman": 70,
       "packPriceToman": 70000,
       "source": "torob",
       "sampleTitle": "هویج دستچین 1 کیلوگرم",
-      "sampleCount": 3
+      "sampleCount": 4
     },
     "ING_BELL_PEPPER": {
-      "unitPriceToman": 115,
-      "packPriceToman": 58000,
+      "unitPriceToman": 210,
+      "packPriceToman": 105000,
       "source": "torob",
-      "sampleTitle": "فلفل دلمه سبز دستچین 1 کیلوگرم",
-      "sampleCount": 6
+      "sampleTitle": "فلفل دلمه نگینی نیم کیلو-ارسال فقط برای تهران",
+      "sampleCount": 2
     },
     "ING_MUSHROOM": {
-      "unitPriceToman": 545,
-      "packPriceToman": 218000,
+      "unitPriceToman": 585,
+      "packPriceToman": 234000,
       "source": "torob",
-      "sampleTitle": "قارچ دکمه ای بسته بندی 200گرم",
-      "sampleCount": 6
+      "sampleTitle": "قارچ خوراکی دکمه ای برند صدف 200 گرم",
+      "sampleCount": 4
     },
     "ING_SPINACH": {
       "unitPriceToman": 150,
       "packPriceToman": 75000,
       "source": "basalam",
       "sampleTitle": "اسفناج تازه خرد شده بسته بندی شده زیپ کیپ یک کیلویی",
-      "sampleCount": 3
+      "sampleCount": 5
     },
     "ING_BROCCOLI": {
-      "unitPriceToman": 170,
-      "packPriceToman": 85000,
+      "unitPriceToman": 220,
+      "packPriceToman": 110000,
       "source": "torob",
       "sampleTitle": "کلم بروکلی درجه یک ( یک کیلوگرمی )",
-      "sampleCount": 6
+      "sampleCount": 5
     },
     "ING_CAULIFLOWER": {
       "unitPriceToman": 160,
@@ -233,18 +247,11 @@
       "sampleCount": 3
     },
     "ING_CELERY": {
-      "unitPriceToman": 125,
-      "packPriceToman": 63000,
-      "source": "torob",
-      "sampleTitle": "کرفس خردشده تازه بسته 1 کیلویی",
-      "sampleCount": 3
-    },
-    "ING_GREEN_BEAN": {
-      "unitPriceToman": 335,
-      "packPriceToman": 168000,
+      "unitPriceToman": 100,
+      "packPriceToman": 50000,
       "source": "basalam",
-      "sampleTitle": "لوبیا سبز خرد شده درشت تازه 1000 گرمی",
-      "sampleCount": 4
+      "sampleTitle": "کرفس خردشده تازه بسته 1 کیلویی",
+      "sampleCount": 2
     },
     "ING_FAVA_BEAN": {
       "unitPriceToman": 435,
@@ -252,6 +259,13 @@
       "source": "basalam",
       "sampleTitle": "باقالی سبز پاک کرده تمیز(5کیلویی) ارسال به صورت پس کرایه میباشد ",
       "sampleCount": 6
+    },
+    "ING_GREEN_BEAN": {
+      "unitPriceToman": 370,
+      "packPriceToman": 185000,
+      "source": "torob",
+      "sampleTitle": "لوبیا قرمز صادراتی آنید ۹۰۰ گرم",
+      "sampleCount": 4
     },
     "ING_GREEN_PEA": {
       "unitPriceToman": 380,
@@ -270,9 +284,9 @@
     "ING_CUCUMBER": {
       "unitPriceToman": 150,
       "packPriceToman": 150000,
-      "source": "basalam",
-      "sampleTitle": "خیارگلخانه - یک کیلوگرم",
-      "sampleCount": 2
+      "source": "torob",
+      "sampleTitle": "خیار بوته‌ای ۱ کیلوگرم",
+      "sampleCount": 3
     },
     "ING_LETTUCE": {
       "unitPriceToman": 95,
@@ -282,11 +296,11 @@
       "sampleCount": 3
     },
     "ING_AVOCADO": {
-      "unitPriceToman": 187300,
-      "packPriceToman": 375000,
-      "source": "torob",
-      "sampleTitle": "آووکادو تازه آمریکایی (180 تا 230 گرم)",
-      "sampleCount": 8
+      "unitPriceToman": 220000,
+      "packPriceToman": 440000,
+      "source": "basalam",
+      "sampleTitle": "آووکادو 1 عدد",
+      "sampleCount": 6
     },
     "ING_LEMON": {
       "unitPriceToman": 25200,
@@ -296,18 +310,18 @@
       "sampleCount": 2
     },
     "ING_LIME": {
-      "unitPriceToman": 11300,
-      "packPriceToman": 90000,
-      "source": "torob",
-      "sampleTitle": "لیمو ترش سنگی عمده 3 کیلوگرم",
+      "unitPriceToman": 14600,
+      "packPriceToman": 117000,
+      "source": "basalam",
+      "sampleTitle": "لیمو ترش ",
       "sampleCount": 1
     },
     "ING_HERB_KUKU": {
-      "unitPriceToman": 285,
-      "packPriceToman": 143000,
-      "source": "basalam",
-      "sampleTitle": "سبزی کوکو معطر با سبزی های محلی شمال در وزن یک کیلویی",
-      "sampleCount": 4
+      "unitPriceToman": 330,
+      "packPriceToman": 165000,
+      "source": "torob",
+      "sampleTitle": "سبزی کوکو تازه بی‌بی گل (پاک‌شده و خردشده) ۲کیلو - ۲ کیلو",
+      "sampleCount": 7
     },
     "ING_HERB_GHORMEH": {
       "unitPriceToman": 250,
@@ -317,11 +331,11 @@
       "sampleCount": 1
     },
     "ING_HERB_ASH": {
-      "unitPriceToman": 270,
-      "packPriceToman": 135000,
+      "unitPriceToman": 305,
+      "packPriceToman": 153000,
       "source": "torob",
       "sampleTitle": "سبزی آش منجمد سبورا ۵۰۰ گرم",
-      "sampleCount": 4
+      "sampleCount": 6
     },
     "ING_DILL": {
       "unitPriceToman": 180,
@@ -345,18 +359,25 @@
       "sampleCount": 1
     },
     "ING_BASIL": {
-      "unitPriceToman": 260,
-      "packPriceToman": 39000,
+      "unitPriceToman": 310,
+      "packPriceToman": 47000,
       "source": "torob",
       "sampleTitle": "ریحان دستچین 1 کیلوگرم",
-      "sampleCount": 1
+      "sampleCount": 2
     },
     "ING_GINGER_FRESH": {
       "unitPriceToman": 625,
       "packPriceToman": 94000,
       "source": "torob",
       "sampleTitle": "زنجبیل پاکستانی تازه عمده 20 کیلو",
-      "sampleCount": 5
+      "sampleCount": 4
+    },
+    "ING_GREEN_ONION": {
+      "unitPriceToman": 105,
+      "packPriceToman": 26000,
+      "source": "torob",
+      "sampleTitle": "پیازچه دستچین 1 کیلوگرم",
+      "sampleCount": 1
     },
     "ING_QUINCE": {
       "unitPriceToman": 375,
@@ -365,117 +386,124 @@
       "sampleTitle": "چای به 1000 گرمی اعلا و تازه گیاهینو - تولید از میوه به اصفهان",
       "sampleCount": 2
     },
-    "ING_RHUBARB": {
-      "unitPriceToman": 295,
-      "packPriceToman": 148000,
-      "source": "basalam",
-      "sampleTitle": "ریواس 1 کیلویی",
-      "sampleCount": 1
-    },
     "ING_BANANA": {
-      "unitPriceToman": 74900,
-      "packPriceToman": 375000,
+      "unitPriceToman": 68600,
+      "packPriceToman": 343000,
       "source": "torob",
       "sampleTitle": "موز اکوادور دستچین 1 کیلوگرم",
       "sampleCount": 5
     },
+    "ING_APPLE": {
+      "unitPriceToman": 39700,
+      "packPriceToman": 238000,
+      "source": "basalam",
+      "sampleTitle": "سیب قرمز - یک کیلوگرم",
+      "sampleCount": 1
+    },
     "ING_POMEGRANATE_SEEDS": {
-      "unitPriceToman": 305,
-      "packPriceToman": 92000,
+      "unitPriceToman": 220,
+      "packPriceToman": 66000,
       "source": "torob",
-      "sampleTitle": "انار دانه شده 400گرمی پمینا",
-      "sampleCount": 4
+      "sampleTitle": "انار درجه یک ۱ کیلوگرم شیراز و ساوه",
+      "sampleCount": 3
     },
     "ING_OLIVES": {
       "unitPriceToman": 500,
       "packPriceToman": 125000,
       "source": "torob",
-      "sampleTitle": "زیتون شور بی‌هسته، ۸۰ گرم",
-      "sampleCount": 18
-    },
-    "ING_YOGURT": {
-      "unitPriceToman": 250,
-      "packPriceToman": 125000,
-      "source": "basalam",
-      "sampleTitle": "ماست کامل ارگانیک 1350 گرمی آقای طبیعی",
-      "sampleCount": 9
+      "sampleTitle": "زیتون بی هسته (۲ کیلوگرمی) | دکتر زیتون",
+      "sampleCount": 15
     },
     "ING_PICKLES": {
-      "unitPriceToman": 275,
-      "packPriceToman": 138000,
+      "unitPriceToman": 230,
+      "packPriceToman": 115000,
       "source": "basalam",
-      "sampleTitle": "خیارشور ممتاز شهدین - 660 گرم - 6 عددی",
+      "sampleTitle": "خیارشور درجه یک شهدین - 660 گرم - 6 عددی",
       "sampleCount": 7
     },
+    "ING_YOGURT": {
+      "unitPriceToman": 285,
+      "packPriceToman": 143000,
+      "source": "basalam",
+      "sampleTitle": "ماست کامل ارگانیک 1350 گرمی آقای طبیعی",
+      "sampleCount": 10
+    },
     "ING_GREEK_YOGURT": {
-      "unitPriceToman": 340,
-      "packPriceToman": 136000,
+      "unitPriceToman": 345,
+      "packPriceToman": 138000,
       "source": "torob",
-      "sampleTitle": "ماست ایسلندی کاله ۹۰۰ گرمی پرو",
-      "sampleCount": 12
+      "sampleTitle": "ماست پروبیوتیک لاکتیویا کاله وزن ۹۰۰ گرم",
+      "sampleCount": 10
     },
     "ING_MILK": {
       "unitPriceToman": 140,
       "packPriceToman": 140000,
       "source": "torob",
       "sampleTitle": "شیر کم چرب 1 لیتری دومینو -باکس 10 عددی",
-      "sampleCount": 13
+      "sampleCount": 11
     },
     "ING_KASHK": {
-      "unitPriceToman": 335,
-      "packPriceToman": 168000,
-      "source": "basalam",
-      "sampleTitle": "کشک قره قروتی نات لاین - 500 گرم",
-      "sampleCount": 21
+      "unitPriceToman": 365,
+      "packPriceToman": 183000,
+      "source": "torob",
+      "sampleTitle": "کشک اسکوییز کاله 250 گرم",
+      "sampleCount": 16
     },
     "ING_HEAVY_CREAM": {
       "unitPriceToman": 620,
       "packPriceToman": 124000,
-      "source": "torob",
-      "sampleTitle": "خامه صبحانه رامک ۲۰۰ سی سی",
-      "sampleCount": 13
-    },
-    "ING_MOZZARELLA": {
-      "unitPriceToman": 1100,
-      "packPriceToman": 440000,
-      "source": "torob",
-      "sampleTitle": "پنیر پیتزا موزارلا 1000 گرمی شگالیو",
-      "sampleCount": 13
-    },
-    "ING_FETA_CHEESE": {
-      "unitPriceToman": 510,
-      "packPriceToman": 204000,
-      "source": "torob",
-      "sampleTitle": "پنیر سفید نسبتا چرب پگاه وزن ۴۰۰ گرم",
-      "sampleCount": 13
+      "source": "basalam",
+      "sampleTitle": "خامه قنادی ممتاز 900 گرمی کاله",
+      "sampleCount": 12
     },
     "ING_BUTTER": {
       "unitPriceToman": 1100,
       "packPriceToman": 110000,
       "source": "torob",
-      "sampleTitle": "کره گیاهی پاستوریزه کاله بزرگ 100 گرم",
-      "sampleCount": 18
+      "sampleTitle": "کره پاستوریزه حیوانی 100 گرمی کاله",
+      "sampleCount": 20
+    },
+    "ING_FETA_CHEESE": {
+      "unitPriceToman": 500,
+      "packPriceToman": 200000,
+      "source": "basalam",
+      "sampleTitle": " پنیر سفید پگاه 400 گرمی",
+      "sampleCount": 12
+    },
+    "ING_MOZZARELLA": {
+      "unitPriceToman": 1100,
+      "packPriceToman": 440000,
+      "source": "basalam",
+      "sampleTitle": "پنیر پیتزا موزارلا 180 گرمی میهن با کشسانی بالا (بسته20عددی)",
+      "sampleCount": 13
     },
     "ING_PARMESAN": {
-      "unitPriceToman": 1900,
-      "packPriceToman": 285000,
+      "unitPriceToman": 1500,
+      "packPriceToman": 225000,
       "source": "torob",
-      "sampleTitle": "پنیر پارمسان - پلاستیک پرس شده 100 گرمی",
+      "sampleTitle": "پنیر دیپ پارمسان و قارچ کالین 100 گرم",
       "sampleCount": 8
     },
     "ING_CHEDDAR": {
       "unitPriceToman": 1200,
       "packPriceToman": 240000,
       "source": "torob",
-      "sampleTitle": "پنیر چدار اسکوییز کاله ۲۵۰ گرم",
-      "sampleCount": 5
+      "sampleTitle": "پنیر دیپ چدار کاله ۱ کیلوگرم",
+      "sampleCount": 7
     },
     "ING_HALLOUMI": {
-      "unitPriceToman": 1400,
-      "packPriceToman": 280000,
+      "unitPriceToman": 1300,
+      "packPriceToman": 260000,
       "source": "torob",
-      "sampleTitle": "پنیر کبابی هالومی کاله 400 گرم",
-      "sampleCount": 16
+      "sampleTitle": "پنیر کبابی کاله ۴۵۰ گرم",
+      "sampleCount": 14
+    },
+    "ING_CREAM_CHEESE": {
+      "unitPriceToman": 630,
+      "packPriceToman": 126000,
+      "source": "basalam",
+      "sampleTitle": "پنیر خامه ای پرچرب پگاه 100 گرمی",
+      "sampleCount": 4
     },
     "ING_COCONUT_MILK": {
       "unitPriceToman": 805,
@@ -483,13 +511,6 @@
       "source": "torob",
       "sampleTitle": "شیر نارگیل 400 میلی لیتر",
       "sampleCount": 6
-    },
-    "ING_CREAM_CHEESE": {
-      "unitPriceToman": 640,
-      "packPriceToman": 128000,
-      "source": "basalam",
-      "sampleTitle": "پنیر سفید نسبتا چرب روزانه 510 گرمی",
-      "sampleCount": 5
     },
     "ING_RICE_IRANI": {
       "unitPriceToman": 480,
@@ -499,52 +520,52 @@
       "sampleCount": 11
     },
     "ING_QUINOA": {
-      "unitPriceToman": 910,
-      "packPriceToman": 364000,
+      "unitPriceToman": 900,
+      "packPriceToman": 360000,
       "source": "basalam",
-      "sampleTitle": "کینوا سفید اعلا 500 گرمی اعتماد خارجی و تازه و مقوی (خاویار گیاهی)",
-      "sampleCount": 6
+      "sampleTitle": "کینوا سفید ممتاز - 500 گرم",
+      "sampleCount": 7
     },
     "ING_RICE_ARBORIO": {
-      "unitPriceToman": 355,
-      "packPriceToman": 178000,
+      "unitPriceToman": 390,
+      "packPriceToman": 195000,
       "source": "basalam",
-      "sampleTitle": "برنج ایرانی گرده نقلی درجه یک با ارسال رایگان (10کیلوگرم)",
-      "sampleCount": 15
+      "sampleTitle": "برنج پاکستانی یزدان 1121 دانه بلند با ارسال رایگان (10 کیلو گرم) ",
+      "sampleCount": 16
     },
     "ING_BULGUR": {
-      "unitPriceToman": 180,
-      "packPriceToman": 90000,
-      "source": "torob",
-      "sampleTitle": "گندم بلغور - یک کیلو",
+      "unitPriceToman": 190,
+      "packPriceToman": 95000,
+      "source": "basalam",
+      "sampleTitle": "بلغور گندم یک کیلویی اعتماد تازه و تمیز (بلغورگندم)",
       "sampleCount": 12
     },
     "ING_BARLEY": {
-      "unitPriceToman": 180,
-      "packPriceToman": 90000,
+      "unitPriceToman": 160,
+      "packPriceToman": 80000,
       "source": "basalam",
-      "sampleTitle": "جو پوست کنده یک کیلویی اعتماد  (جوپوست کنده )",
-      "sampleCount": 15
+      "sampleTitle": "جو  پوست کنده . کاملا تمیز . یک کیلویی",
+      "sampleCount": 16
     },
     "ING_OATS": {
-      "unitPriceToman": 355,
-      "packPriceToman": 178000,
-      "source": "basalam",
-      "sampleTitle": "جو دوسر پرک فوری 500 گرم",
+      "unitPriceToman": 360,
+      "packPriceToman": 180000,
+      "source": "torob",
+      "sampleTitle": "جو دوسر پرک فوری فله ۵۰۰ گرم",
       "sampleCount": 1
     },
     "ING_SPAGHETTI": {
-      "unitPriceToman": 215,
-      "packPriceToman": 108000,
-      "source": "basalam",
-      "sampleTitle": "اسپاگتی قطر 1.2 زر ماکارون 700 گرمی",
-      "sampleCount": 8
+      "unitPriceToman": 225,
+      "packPriceToman": 113000,
+      "source": "torob",
+      "sampleTitle": "ماکارونی (اسپاگتی) قطر 1.5 زر ماکارون 500 گرم",
+      "sampleCount": 10
     },
     "ING_NOODLE_ASIAN": {
-      "unitPriceToman": 315,
-      "packPriceToman": 126000,
-      "source": "torob",
-      "sampleTitle": "نودل اندومی طعم رشته سرخ شده وزن ۳۷۵ گرم بسته ۵ عددی",
+      "unitPriceToman": 445,
+      "packPriceToman": 178000,
+      "source": "basalam",
+      "sampleTitle": "نودل با طعم سبزیجات هاتی کارا بسته 5 عددی",
       "sampleCount": 2
     },
     "ING_RESHTEH_ASH": {
@@ -552,63 +573,77 @@
       "packPriceToman": 105000,
       "source": "basalam",
       "sampleTitle": "رشته آش سبوس دار خانگی 500 گرمی خانه احسان کاشمر ",
-      "sampleCount": 3
+      "sampleCount": 7
     },
     "ING_RESHTEH_POLO": {
       "unitPriceToman": 255,
       "packPriceToman": 128000,
       "source": "basalam",
       "sampleTitle": "رشته پلویی 500 گرمی",
-      "sampleCount": 7
+      "sampleCount": 15
     },
     "ING_VERMICELLI": {
       "unitPriceToman": 185,
       "packPriceToman": 74000,
       "source": "basalam",
       "sampleTitle": "ورمیشل برمایون(رشته سوپ)-300 گرمی",
-      "sampleCount": 1
-    },
-    "ING_TORTILLA": {
-      "unitPriceToman": 19200,
-      "packPriceToman": 154000,
-      "source": "basalam",
-      "sampleTitle": "نان جو رژیمی و خشک صدرا اصفهان، 5 عددی و ترد، 45 سانت، 340 گرم",
-      "sampleCount": 3
-    },
-    "ING_TOAST_BREAD": {
-      "unitPriceToman": 9500,
-      "packPriceToman": 133000,
-      "source": "basalam",
-      "sampleTitle": "نان محلی تیری سبوس دار فارس - 1000 گرم",
       "sampleCount": 7
     },
-    "ING_BURGER_BUN": {
-      "unitPriceToman": 21300,
-      "packPriceToman": 85000,
+    "ING_TORTILLA": {
+      "unitPriceToman": 21800,
+      "packPriceToman": 174000,
       "source": "basalam",
-      "sampleTitle": "نان جو رژیمی و خشک صدرا اصفهان، 4 عددی و ترد، 45 سانت، 280 گرم",
-      "sampleCount": 3
-    },
-    "ING_FLOUR_WHEAT": {
-      "unitPriceToman": 150,
-      "packPriceToman": 150000,
-      "source": "basalam",
-      "sampleTitle": "آرد سفید یک کیلو گرم",
+      "sampleTitle": "نان جو رژیمی و خشک صدرا اصفهان، 5 عددی و ترد، 45 سانت، 340 گرم",
       "sampleCount": 5
     },
-    "ING_BREADCRUMBS": {
-      "unitPriceToman": 240,
-      "packPriceToman": 72000,
-      "source": "basalam",
-      "sampleTitle": "پودر سوخاری نارنجی تردان - 200 گرم",
+    "ING_PITA_BREAD": {
+      "unitPriceToman": 23700,
+      "packPriceToman": 142000,
+      "source": "torob",
+      "sampleTitle": "نان لواش پیتا پروتئین سه نان 5 عددی",
       "sampleCount": 2
     },
-    "ING_CHICKPEA_FLOUR": {
-      "unitPriceToman": 460,
-      "packPriceToman": 230000,
+    "ING_TOAST_BREAD": {
+      "unitPriceToman": 11200,
+      "packPriceToman": 157000,
+      "source": "torob",
+      "sampleTitle": "نان تست سبوس‌دار سه نان بسته ۵ عددی ۵۳۰ گرم",
+      "sampleCount": 9
+    },
+    "ING_BURGER_BUN": {
+      "unitPriceToman": 24800,
+      "packPriceToman": 99000,
       "source": "basalam",
-      "sampleTitle": "آرد نخودچی اعلا 500 گرمی اعتماد تازه و خالص (آردنخودچی)",
+      "sampleTitle": "نان جو رژیمی و خشک صدرا اصفهان، 4 عددی و ترد، 45 سانت، 280 گرم",
+      "sampleCount": 4
+    },
+    "ING_PIZZA_DOUGH": {
+      "unitPriceToman": 350,
+      "packPriceToman": 140000,
+      "source": "torob",
+      "sampleTitle": "خمیر یوفکا مستطیلی داناک ۷۰۰ گرم",
       "sampleCount": 6
+    },
+    "ING_FLOUR_WHEAT": {
+      "unitPriceToman": 160,
+      "packPriceToman": 160000,
+      "source": "torob",
+      "sampleTitle": "آرد سفید گندم ۱ کیلو",
+      "sampleCount": 12
+    },
+    "ING_BREADCRUMBS": {
+      "unitPriceToman": 405,
+      "packPriceToman": 122000,
+      "source": "torob",
+      "sampleTitle": "پودر سوخاری پانکو اسپایسی ۲۰۰ گرم",
+      "sampleCount": 7
+    },
+    "ING_CHICKPEA_FLOUR": {
+      "unitPriceToman": 440,
+      "packPriceToman": 220000,
+      "source": "basalam",
+      "sampleTitle": "آرد نخودچی درجه یک بسته 400 گرمی لوازم قنادی شرکت مزرعه طلایی ",
+      "sampleCount": 5
     },
     "ING_RED_BEANS": {
       "unitPriceToman": 385,
@@ -617,13 +652,6 @@
       "sampleTitle": "لوبیا قرمز محلی مرغوب و خوش پخت 900 گرمی",
       "sampleCount": 6
     },
-    "ING_WHITE_BEANS": {
-      "unitPriceToman": 500,
-      "packPriceToman": 250000,
-      "source": "basalam",
-      "sampleTitle": "لوبیا سفید اعلا ایرانی 900 گرمی",
-      "sampleCount": 8
-    },
     "ING_PINTO_BEANS": {
       "unitPriceToman": 440,
       "packPriceToman": 220000,
@@ -631,11 +659,18 @@
       "sampleTitle": "لوبیا چیتی محلی مرغوب و خوش پخت 900 گرمی",
       "sampleCount": 6
     },
-    "ING_BLACK_BEANS": {
-      "unitPriceToman": 365,
-      "packPriceToman": 183000,
+    "ING_WHITE_BEANS": {
+      "unitPriceToman": 390,
+      "packPriceToman": 195000,
       "source": "basalam",
-      "sampleTitle": "لوبیا سفید درجه یک خمین 500 گرمی ",
+      "sampleTitle": "لوبیا سفید 900 گرمی پاک شده نوسار ",
+      "sampleCount": 7
+    },
+    "ING_BLACK_BEANS": {
+      "unitPriceToman": 380,
+      "packPriceToman": 190000,
+      "source": "basalam",
+      "sampleTitle": "لوبیا چیتی اعلا 500 گرمی اعتماد تازه ( لوبیاچیتی )",
       "sampleCount": 7
     },
     "ING_CHICKPEA": {
@@ -652,11 +687,18 @@
       "sampleTitle": "لپه ریزایرانی اعلا اذرشهر 900 گرمی با برند بانیلدا",
       "sampleCount": 9
     },
+    "ING_LENTILS": {
+      "unitPriceToman": 310,
+      "packPriceToman": 155000,
+      "source": "basalam",
+      "sampleTitle": "عدس درشت 900 گرمی بارفروش",
+      "sampleCount": 10
+    },
     "ING_RED_LENTILS": {
       "unitPriceToman": 305,
       "packPriceToman": 153000,
       "source": "basalam",
-      "sampleTitle": "دال عدس پاک شده(عدس قرمز) (2000 گرمی) ",
+      "sampleTitle": "دال عدس 500 گرم",
       "sampleCount": 6
     },
     "ING_MUNG_BEANS": {
@@ -666,13 +708,6 @@
       "sampleTitle": "ماش ایرانی 900 گرمی",
       "sampleCount": 4
     },
-    "ING_LENTILS": {
-      "unitPriceToman": 335,
-      "packPriceToman": 168000,
-      "source": "basalam",
-      "sampleTitle": "عدس ریز 900 گرمی بارفروش",
-      "sampleCount": 11
-    },
     "ING_BLACK_EYED_PEA": {
       "unitPriceToman": 445,
       "packPriceToman": 223000,
@@ -681,18 +716,18 @@
       "sampleCount": 6
     },
     "ING_WALNUT": {
-      "unitPriceToman": 2100,
-      "packPriceToman": 525000,
+      "unitPriceToman": 2300,
+      "packPriceToman": 575000,
       "source": "basalam",
-      "sampleTitle": "مغز گردو صبحانه تویسرکان - 500 گرمی",
-      "sampleCount": 10
+      "sampleTitle": "مغز گردو سفید ممتاز آذرشهر 500 گرمی ، 90درصد دوپر تازه ، آذرگردو",
+      "sampleCount": 9
     },
     "ING_PEANUT_BUTTER": {
       "unitPriceToman": 975,
       "packPriceToman": 293000,
       "source": "basalam",
       "sampleTitle": "کره بادام زمینی 300 گرمی / تولید روز/ اردکان",
-      "sampleCount": 1
+      "sampleCount": 2
     },
     "ING_PINE_NUTS": {
       "unitPriceToman": 1400,
@@ -701,110 +736,96 @@
       "sampleTitle": "دانه کتان با کیفیت عالی، بار امسالی و تازه(1کیلوگرم)",
       "sampleCount": 2
     },
+    "ING_TAHINI": {
+      "unitPriceToman": 1000,
+      "packPriceToman": 350000,
+      "source": "basalam",
+      "sampleTitle": "ارده کنجد ممتاز کیلا اردکان ( 500 گرمی )",
+      "sampleCount": 8
+    },
     "ING_CHIA_SEEDS": {
       "unitPriceToman": 1400,
       "packPriceToman": 280000,
       "source": "basalam",
       "sampleTitle": "دانه چیا اعلا 250 گرم برند مشرق زمین",
-      "sampleCount": 4
-    },
-    "ING_TAHINI": {
-      "unitPriceToman": 990,
-      "packPriceToman": 347000,
-      "source": "basalam",
-      "sampleTitle": "ارده ممتاز ایرانی از  کنجد شستشو شده 500 گرمی",
-      "sampleCount": 9
-    },
-    "ING_SESAME_SEEDS": {
-      "unitPriceToman": 750,
-      "packPriceToman": 113000,
-      "source": "basalam",
-      "sampleTitle": "کنجد بوداده(تفت داده) (500 گرم) ",
       "sampleCount": 5
     },
+    "ING_SESAME_SEEDS": {
+      "unitPriceToman": 700,
+      "packPriceToman": 105000,
+      "source": "basalam",
+      "sampleTitle": "کنجد بوداده(تفت داده) (1000 گرمی )",
+      "sampleCount": 2
+    },
     "ING_TOMATO_PASTE": {
-      "unitPriceToman": 6600,
-      "packPriceToman": 198000,
+      "unitPriceToman": 6300,
+      "packPriceToman": 189000,
       "source": "basalam",
       "sampleTitle": "رب گوجه فرنگی چین چین 800 گرمی",
-      "sampleCount": 9
+      "sampleCount": 10
     },
     "ING_POMEGRANATE_PASTE": {
-      "unitPriceToman": 12600,
-      "packPriceToman": 315000,
+      "unitPriceToman": 10800,
+      "packPriceToman": 270000,
       "source": "basalam",
-      "sampleTitle": "رب انار رسمی(دوطعم ترش،ملس) ،پخت خانگی،500 گرمی،گیلان.رشت",
-      "sampleCount": 9
+      "sampleTitle": "رب انار ملس بختگان 500 گرمی",
+      "sampleCount": 10
     },
     "ING_BARBERRY": {
-      "unitPriceToman": 1100,
-      "packPriceToman": 220000,
+      "unitPriceToman": 1000,
+      "packPriceToman": 200000,
       "source": "basalam",
-      "sampleTitle": "زرشک پفکی (درجه یک) 250 گرم",
-      "sampleCount": 11
+      "sampleTitle": "زرشک پفکی درجه یک 250 گرم فله",
+      "sampleCount": 12
     },
     "ING_RAISIN": {
-      "unitPriceToman": 820,
-      "packPriceToman": 205000,
+      "unitPriceToman": 830,
+      "packPriceToman": 208000,
       "source": "basalam",
-      "sampleTitle": "کشمش پلویی طلایی سوپر اعلا تاکستان 500 گرم ",
+      "sampleTitle": "کشمش پلویی قرمز اعلا کاملاً پاکشده و بدون دم (500 گرم)",
       "sampleCount": 9
     },
-    "ING_DATES": {
-      "unitPriceToman": 470,
-      "packPriceToman": 235000,
-      "source": "basalam",
-      "sampleTitle": "خرمای مضافتی لوکس بم تازه (700 گرم)",
-      "sampleCount": 1
-    },
     "ING_DRIED_PLUM": {
-      "unitPriceToman": 820,
-      "packPriceToman": 205000,
+      "unitPriceToman": 745,
+      "packPriceToman": 186000,
       "source": "basalam",
-      "sampleTitle": "آلو نمکی درجه یک خوانسار ، آلو خورشتی ، آلو بخارا ( 250 گرم) خشکبار خوان",
+      "sampleTitle": "آلو خورشتی درجه یک _ 500 گرم",
       "sampleCount": 4
     },
     "ING_ORANGE_PEEL": {
-      "unitPriceToman": 800,
-      "packPriceToman": 120000,
+      "unitPriceToman": 380,
+      "packPriceToman": 57000,
       "source": "basalam",
-      "sampleTitle": "خلال پوست پرتقال شیرین شده 250 گرمی",
-      "sampleCount": 1
+      "sampleTitle": "خلال پوست پرتقال 100 گرمی خشک شده اعلاء",
+      "sampleCount": 2
     },
     "ING_TAMARIND_PASTE": {
-      "unitPriceToman": 360,
-      "packPriceToman": 90000,
+      "unitPriceToman": 610,
+      "packPriceToman": 153000,
       "source": "basalam",
-      "sampleTitle": "تمر هندی کشتی ویار 250 گرم ",
-      "sampleCount": 6
+      "sampleTitle": "تمر هندی کشتی 250 گرمی",
+      "sampleCount": 4
     },
     "ING_OLIVE_OIL": {
       "unitPriceToman": 31200,
       "packPriceToman": 1092000,
       "source": "basalam",
       "sampleTitle": "روغن زیتون فرابکر پرس سرد و ارگانیک بدون مواد افزودنی و نگهدارنده 500 می",
-      "sampleCount": 10
+      "sampleCount": 8
     },
     "ING_COOKING_OIL": {
       "unitPriceToman": 5800,
       "packPriceToman": 348000,
       "source": "basalam",
       "sampleTitle": "روغن مایع سرخ کردنی 1.5 لیتری ",
-      "sampleCount": 4
+      "sampleCount": 5
     },
     "ING_SESAME_OIL": {
-      "unitPriceToman": 18500,
-      "packPriceToman": 370000,
+      "unitPriceToman": 18000,
+      "packPriceToman": 360000,
       "source": "basalam",
-      "sampleTitle": "روغن کنجد گیاه قانون - 500 میلی لیتر",
+      "sampleTitle": "روغن ارده کنجد گیاه قانون - 500 میلی لیتر",
       "sampleCount": 12
-    },
-    "ING_SOY_SAUCE": {
-      "unitPriceToman": 12900,
-      "packPriceToman": 323000,
-      "source": "basalam",
-      "sampleTitle": "سس سویا ویرجینیا گرین گاردن _ 1000 میلی لیتر",
-      "sampleCount": 1
     },
     "ING_BALSAMIC_VINEGAR": {
       "unitPriceToman": 16100,
@@ -814,11 +835,11 @@
       "sampleCount": 8
     },
     "ING_GRAPE_VINEGAR": {
-      "unitPriceToman": 2500,
-      "packPriceToman": 100000,
+      "unitPriceToman": 2100,
+      "packPriceToman": 84000,
       "source": "basalam",
-      "sampleTitle": "سرکه سیب خانگی - 1 لیتری",
-      "sampleCount": 1
+      "sampleTitle": "سرکه سیب اعلا(1 لیتری) خمری",
+      "sampleCount": 5
     },
     "ING_VERJUICE": {
       "unitPriceToman": 3900,
@@ -828,11 +849,11 @@
       "sampleCount": 7
     },
     "ING_HONEY": {
-      "unitPriceToman": 20500,
-      "packPriceToman": 513000,
+      "unitPriceToman": 17200,
+      "packPriceToman": 430000,
       "source": "basalam",
-      "sampleTitle": "عسل طبیعی چند گیاه - 500 گرم درب پیچی - پارس کندو خوانسار",
-      "sampleCount": 10
+      "sampleTitle": "عسل گون گز طبیعی 5ستاره فدک (500 گرم)",
+      "sampleCount": 7
     },
     "ING_MUSTARD": {
       "unitPriceToman": 9800,
@@ -842,11 +863,11 @@
       "sampleCount": 4
     },
     "ING_MAYONNAISE": {
-      "unitPriceToman": 11200,
-      "packPriceToman": 280000,
+      "unitPriceToman": 10900,
+      "packPriceToman": 273000,
       "source": "basalam",
-      "sampleTitle": "سس مایونز مهرام 1400 گرمی",
-      "sampleCount": 6
+      "sampleTitle": "سس مایونز مهرام 970 گرمی",
+      "sampleCount": 8
     },
     "ING_SALSA": {
       "unitPriceToman": 6000,
@@ -855,19 +876,12 @@
       "sampleTitle": "سس دیپ سالسا مهرام - 340 گرم",
       "sampleCount": 1
     },
-    "ING_CHICKEN_BROTH": {
-      "unitPriceToman": 14600,
-      "packPriceToman": 88000,
-      "source": "basalam",
-      "sampleTitle": "عصاره زعفران اصل آریانایک(پس کرایه و هزینه ارسال با خریدار)سفارش حتما یک",
-      "sampleCount": 2
-    },
     "ING_SRIRACHA": {
-      "unitPriceToman": 9100,
-      "packPriceToman": 182000,
+      "unitPriceToman": 6600,
+      "packPriceToman": 132000,
       "source": "basalam",
-      "sampleTitle": "سس تند فلفل و سیر گلوریا ",
-      "sampleCount": 4
+      "sampleTitle": "سس فلفل سبز تند گلوریا - 500 گرم",
+      "sampleCount": 2
     },
     "ING_BBQ_SAUCE": {
       "unitPriceToman": 5700,
@@ -876,18 +890,25 @@
       "sampleTitle": "سس باربیکیو رژیمی کاله ـ 330 گرم",
       "sampleCount": 2
     },
-    "ING_SUGAR": {
-      "unitPriceToman": 2000,
-      "packPriceToman": 120000,
+    "ING_CHICKEN_BROTH": {
+      "unitPriceToman": 14600,
+      "packPriceToman": 88000,
       "source": "basalam",
-      "sampleTitle": "شکر سفید (یک کیلویی)",
-      "sampleCount": 4
+      "sampleTitle": "عصاره زعفران اصل آریانایک(پس کرایه و هزینه ارسال با خریدار)سفارش حتما یک",
+      "sampleCount": 2
+    },
+    "ING_SUGAR": {
+      "unitPriceToman": 2200,
+      "packPriceToman": 132000,
+      "source": "basalam",
+      "sampleTitle": "شکر سفید تنظیم بازاری (1 کیلویی)",
+      "sampleCount": 5
     },
     "ING_ROSEWATER": {
       "unitPriceToman": 4600,
       "packPriceToman": 138000,
       "source": "basalam",
-      "sampleTitle": "گلاب 1 لیتری ممتاز کاشان صد درصد طبیعی با بالاترین کیفیت",
+      "sampleTitle": "گلاب دو آتشه کاشان خالص 1 لیتری",
       "sampleCount": 9
     },
     "ING_SAFFRON": {
@@ -895,48 +916,48 @@
       "packPriceToman": 378000,
       "source": "basalam",
       "sampleTitle": "زعفران سرگل ممتاز قائنات سان زر ( پک 5 عدد یک مثقالی )",
-      "sampleCount": 2
+      "sampleCount": 1
     },
     "ING_DRIED_LIME": {
-      "unitPriceToman": 14400,
-      "packPriceToman": 216000,
+      "unitPriceToman": 16300,
+      "packPriceToman": 245000,
       "source": "basalam",
-      "sampleTitle": "لیمو عمانی میناب  250 گرم(محصول تایید شده بدون تلخ)",
-      "sampleCount": 2
+      "sampleTitle": "لیمو عمانی درشت اعلا ( 250 گرم ) دارودرخت",
+      "sampleCount": 1
+    },
+    "ING_CINNAMON": {
+      "unitPriceToman": 4300,
+      "packPriceToman": 86000,
+      "source": "basalam",
+      "sampleTitle": "پودر دارچین اعلای 100 گرم",
+      "sampleCount": 10
     },
     "ING_TURMERIC": {
       "unitPriceToman": 4000,
       "packPriceToman": 100000,
       "source": "basalam",
       "sampleTitle": "پودر زردچوبه خالص(100 گرم ) ",
-      "sampleCount": 7
-    },
-    "ING_CINNAMON": {
-      "unitPriceToman": 4400,
-      "packPriceToman": 88000,
-      "source": "basalam",
-      "sampleTitle": "پودر دارچین اعلای 100 گرم",
-      "sampleCount": 9
-    },
-    "ING_CUMIN": {
-      "unitPriceToman": 4300,
-      "packPriceToman": 86000,
-      "source": "basalam",
-      "sampleTitle": "زیره سبز ریحان 100 گرم ",
-      "sampleCount": 9
-    },
-    "ING_SUMAC": {
-      "unitPriceToman": 6900,
-      "packPriceToman": 138000,
-      "source": "basalam",
-      "sampleTitle": "سماق قرمز وزن خالص 100 گرم بسته بندی شده داخل پاکت با لیبل چاپی",
       "sampleCount": 6
     },
-    "ING_CURRY_POWDER": {
+    "ING_CUMIN": {
       "unitPriceToman": 4500,
       "packPriceToman": 90000,
       "source": "basalam",
-      "sampleTitle": "ادویه کاری هندی خوشبو و معطر 100 گرم",
+      "sampleTitle": "زیره سبز ممتاز (100 گرم) سوغات دزفول",
+      "sampleCount": 8
+    },
+    "ING_SUMAC": {
+      "unitPriceToman": 8600,
+      "packPriceToman": 172000,
+      "source": "basalam",
+      "sampleTitle": "سماق قرمز 100 گرم با شرط مرجوعی (ارسال رایگان با خرید بالا 2 میلیون توما",
+      "sampleCount": 6
+    },
+    "ING_CURRY_POWDER": {
+      "unitPriceToman": 4100,
+      "packPriceToman": 82000,
+      "source": "basalam",
+      "sampleTitle": "ادویه کاری درجه یک (100 گرم)",
       "sampleCount": 7
     },
     "ING_PAPRIKA": {
@@ -944,34 +965,27 @@
       "packPriceToman": 78000,
       "source": "basalam",
       "sampleTitle": "پودر پاپریکا ایرانی خالص، 100 گرم",
-      "sampleCount": 7
+      "sampleCount": 9
     },
     "ING_OREGANO": {
-      "unitPriceToman": 7000,
-      "packPriceToman": 140000,
+      "unitPriceToman": 4000,
+      "packPriceToman": 80000,
       "source": "basalam",
-      "sampleTitle": "برگ آویشن کوهی خشک 100 گرم",
-      "sampleCount": 2
+      "sampleTitle": "گیاه برگ آویشن (آزربه) 100 گرم (خشک)",
+      "sampleCount": 3
     },
     "ING_DRIED_MINT": {
-      "unitPriceToman": 4400,
-      "packPriceToman": 88000,
+      "unitPriceToman": 4800,
+      "packPriceToman": 96000,
       "source": "basalam",
-      "sampleTitle": "نعناع خشک ممتاز ادویان - 100 گرم",
-      "sampleCount": 6
-    },
-    "ING_BLACK_PEPPER": {
-      "unitPriceToman": 1800,
-      "packPriceToman": 54000,
-      "source": "basalam",
-      "sampleTitle": "فلفل سیاه با کیفیت ( 100/250/500 گرم) جلالی تبریز",
-      "sampleCount": 1
+      "sampleTitle": "نعناع فلفلی خشک - بلغور - 100 گرم",
+      "sampleCount": 5
     },
     "ING_ZAATAR": {
-      "unitPriceToman": 6200,
-      "packPriceToman": 112000,
+      "unitPriceToman": 11800,
+      "packPriceToman": 212000,
       "source": "basalam",
-      "sampleTitle": "ادویه زعتر لبنانی (بِه تَن)",
+      "sampleTitle": "ادویه زعتر لبنانی درجه یک",
       "sampleCount": 1
     },
     "ING_TACO_SPICE": {
@@ -979,91 +993,66 @@
       "packPriceToman": 120000,
       "source": "basalam",
       "sampleTitle": "ادویه تاکو مکزیکی/برخلاف ترکیبش اصلا تندنیست گرم و دودی است",
-      "sampleCount": 2
+      "sampleCount": 3
     },
     "ING_DUCK_MEAT": {
       "unitPriceToman": 1100,
       "packPriceToman": 1100000,
       "source": "estimated"
     },
-    "ING_LAMB_LIVER": {
-      "unitPriceToman": 1400,
-      "packPriceToman": 700000,
-      "source": "estimated"
-    },
-    "ING_TOMATO": {
-      "unitPriceToman": 125,
-      "packPriceToman": 125000,
-      "source": "estimated"
-    },
     "ING_OKRA": {
-      "unitPriceToman": 330,
-      "packPriceToman": 165000,
+      "unitPriceToman": 345,
+      "packPriceToman": 173000,
       "source": "estimated"
     },
     "ING_ARUGULA": {
-      "unitPriceToman": 425,
-      "packPriceToman": 85000,
+      "unitPriceToman": 445,
+      "packPriceToman": 89000,
       "source": "estimated"
     },
     "ING_MINT_FRESH": {
-      "unitPriceToman": 305,
-      "packPriceToman": 61000,
-      "source": "estimated"
-    },
-    "ING_GREEN_ONION": {
-      "unitPriceToman": 235,
-      "packPriceToman": 59000,
+      "unitPriceToman": 320,
+      "packPriceToman": 64000,
       "source": "estimated"
     },
     "ING_CHILI_PEPPER": {
-      "unitPriceToman": 9500,
-      "packPriceToman": 95000,
+      "unitPriceToman": 9900,
+      "packPriceToman": 99000,
       "source": "estimated"
     },
     "ING_GRAPE_LEAVES": {
-      "unitPriceToman": 380,
-      "packPriceToman": 152000,
+      "unitPriceToman": 395,
+      "packPriceToman": 158000,
       "source": "estimated"
     },
     "ING_BEETROOT": {
-      "unitPriceToman": 130,
-      "packPriceToman": 130000,
+      "unitPriceToman": 135,
+      "packPriceToman": 135000,
+      "source": "estimated"
+    },
+    "ING_RHUBARB": {
+      "unitPriceToman": 345,
+      "packPriceToman": 173000,
       "source": "estimated"
     },
     "ING_BERRIES": {
-      "unitPriceToman": 660,
-      "packPriceToman": 165000,
-      "source": "estimated"
-    },
-    "ING_APPLE": {
-      "unitPriceToman": 37800,
-      "packPriceToman": 227000,
+      "unitPriceToman": 690,
+      "packPriceToman": 173000,
       "source": "estimated"
     },
     "ING_PASTA_PENNE": {
-      "unitPriceToman": 210,
-      "packPriceToman": 105000,
+      "unitPriceToman": 230,
+      "packPriceToman": 115000,
       "source": "estimated"
     },
     "ING_LASAGNA_SHEET": {
-      "unitPriceToman": 310,
-      "packPriceToman": 155000,
+      "unitPriceToman": 340,
+      "packPriceToman": 170000,
       "source": "estimated"
     },
     "ING_SANGAK_BREAD": {
-      "unitPriceToman": 40100,
-      "packPriceToman": 80000,
-      "source": "estimated"
-    },
-    "ING_PITA_BREAD": {
-      "unitPriceToman": 24500,
-      "packPriceToman": 147000,
-      "source": "estimated"
-    },
-    "ING_PIZZA_DOUGH": {
-      "unitPriceToman": 265,
-      "packPriceToman": 106000,
+      "unitPriceToman": 43500,
+      "packPriceToman": 87000,
       "source": "estimated"
     },
     "ING_ALMOND_SLIVER": {
@@ -1081,44 +1070,59 @@
       "packPriceToman": 440000,
       "source": "estimated"
     },
+    "ING_DATES": {
+      "unitPriceToman": 475,
+      "packPriceToman": 238000,
+      "source": "estimated"
+    },
     "ING_SOUR_CHERRY": {
-      "unitPriceToman": 640,
-      "packPriceToman": 320000,
+      "unitPriceToman": 635,
+      "packPriceToman": 318000,
+      "source": "estimated"
+    },
+    "ING_SOY_SAUCE": {
+      "unitPriceToman": 14700,
+      "packPriceToman": 368000,
       "source": "estimated"
     },
     "ING_PESTO_SAUCE": {
-      "unitPriceToman": 32100,
-      "packPriceToman": 385000,
+      "unitPriceToman": 31700,
+      "packPriceToman": 380000,
       "source": "estimated"
     },
     "ING_VEG_BROTH": {
-      "unitPriceToman": 13800,
-      "packPriceToman": 83000,
+      "unitPriceToman": 13600,
+      "packPriceToman": 82000,
       "source": "estimated"
     },
     "ING_COCOA_POWDER": {
-      "unitPriceToman": 14900,
-      "packPriceToman": 224000,
+      "unitPriceToman": 14700,
+      "packPriceToman": 221000,
       "source": "estimated"
     },
     "ING_ADVIEH_PERSIAN": {
-      "unitPriceToman": 5500,
-      "packPriceToman": 110000,
+      "unitPriceToman": 6000,
+      "packPriceToman": 120000,
       "source": "estimated"
     },
     "ING_CARDAMOM": {
-      "unitPriceToman": 13100,
-      "packPriceToman": 157000,
+      "unitPriceToman": 14300,
+      "packPriceToman": 172000,
+      "source": "estimated"
+    },
+    "ING_BLACK_PEPPER": {
+      "unitPriceToman": 2700,
+      "packPriceToman": 81000,
       "source": "estimated"
     },
     "ING_ANGELICA": {
-      "unitPriceToman": 5500,
-      "packPriceToman": 99000,
+      "unitPriceToman": 6000,
+      "packPriceToman": 108000,
       "source": "estimated"
     },
     "ING_SOUP_STOCK_CUBE": {
-      "unitPriceToman": 5500,
-      "packPriceToman": 66000,
+      "unitPriceToman": 6000,
+      "packPriceToman": 72000,
       "source": "estimated"
     }
   }
